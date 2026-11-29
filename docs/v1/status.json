@@ -1383,52 +1383,32 @@
       }
     },
     "2026-11-29": {
-      "last_checked_at": "2026-11-29T16:14:21+09:00",
+      "last_checked_at": "2026-11-29T16:16:16+09:00",
       "status": "partial",
       "race_recovery": {
-        "01/02": {
+        "13/12": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795936461
-        },
-        "02/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1795936461
-        },
-        "03/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1795936461
-        },
-        "06/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1795936461
-        },
-        "15/02": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1795936461
+          "attempted_at": 1795936577
         },
         "20/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795936461
+          "attempted_at": 1795936577
         }
       },
-      "last_success_at": "2026-11-29T16:15:03+09:00",
+      "last_success_at": "2026-11-29T16:16:35+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261129.json",
-        "http_last_modified": "Sun, 29 Nov 2026 07:04:50 GMT",
-        "etag": "\"6b0bce92-1ab7b6\""
+        "http_last_modified": "Sun, 29 Nov 2026 07:14:42 GMT",
+        "etag": "\"6b0bd0e2-1ac3cd\""
       },
-      "sha256": "6cfdc1ecc0aba9619c9cc5670a356cf1758a2ca1df17031bcf8b1a4069d2fff0",
+      "sha256": "9eac59d2168ae4a73eb2463e18dba1e2a208d069633e29f0dd560360ad9cf588",
       "summary": {
         "stadium_count": 16,
         "race_count": 192,
         "with_preview_count": 192,
-        "with_result_count": 122,
+        "with_result_count": 127,
         "grade_race_counts": {
           "G3": 12,
           "SG": 12,
@@ -1437,7 +1417,7 @@
       }
     }
   },
-  "updated_at": "2026-11-29T16:15:03+09:00",
+  "updated_at": "2026-11-29T16:16:35+09:00",
   "today_date": "2026-11-29",
   "today_available": true
 }
