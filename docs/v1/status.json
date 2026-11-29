@@ -1383,46 +1383,56 @@
       }
     },
     "2026-11-29": {
-      "last_checked_at": "2026-11-29T11:08:23+09:00",
+      "last_checked_at": "2026-11-29T11:10:25+09:00",
       "status": "partial",
       "race_recovery": {
         "02/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
+        },
+        "03/01": {
+          "reason": "missing_result",
+          "state": "awaiting_official",
+          "attempted_at": 1795918225
         },
         "05/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
+        },
+        "05/02": {
+          "reason": "missing_result",
+          "state": "awaiting_official",
+          "attempted_at": 1795918225
         },
         "06/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
         },
         "08/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
         },
         "14/04": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
         },
         "17/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
         },
         "18/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1795918104
+          "attempted_at": 1795918225
         }
       },
-      "last_success_at": "2026-11-29T11:09:12+09:00",
+      "last_success_at": "2026-11-29T11:11:26+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261129.json",
         "http_last_modified": "Sun, 29 Nov 2026 01:54:22 GMT",
@@ -1442,7 +1452,7 @@
       }
     }
   },
-  "updated_at": "2026-11-29T11:09:12+09:00",
+  "updated_at": "2026-11-29T11:11:26+09:00",
   "today_date": "2026-11-29",
   "today_available": true
 }
