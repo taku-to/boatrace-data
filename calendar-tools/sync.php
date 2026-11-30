@@ -538,6 +538,7 @@ if (realpath($_SERVER['SCRIPT_FILENAME']) === __FILE__) {
     $now = new DateTimeImmutable('first day of this month', new DateTimeZone('Asia/Tokyo'));
     $months = $selected === '' ? array_map(fn($i)=>$now->modify("+$i month")->format('Ym'), [0,1,2]) : [$selected];
     $failed = false;
+    $denied = false;
     foreach ($months as $month) {
         try {
             if (!calMonth($month)) throw new InvalidArgumentException('年月はYYYYMM形式で指定してください。');
@@ -545,7 +546,20 @@ if (realpath($_SERVER['SCRIPT_FILENAME']) === __FILE__) {
         } catch (Throwable $e) {
             fwrite(STDERR, "$month: ".$e->getMessage()."\n");
             $failed = true;
-            if ($e instanceof CalendarDenied) break;
+            if ($e instanceof CalendarDenied) {
+                $denied = true;
+                break;
+            }
+        }
+    }
+    if (!$denied && ($selected === '' || calMonth($selected))) {
+        try {
+            require_once __DIR__ . '/midnight.php';
+            $html = officialPage('extent/common/midnightboatrace/index.php', 'utm_source=chatgpt.com');
+            saveMidnightSeason($html, dirname(__DIR__) . '/docs/calendar/v1/midnight.json');
+        } catch (Throwable $e) {
+            fwrite(STDERR, 'ミッドナイト: ' . $e->getMessage() . PHP_EOL);
+            $failed = true;
         }
     }
     exit($failed ? 1 : 0);
