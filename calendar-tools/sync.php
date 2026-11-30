@@ -533,10 +533,23 @@ function saveCandidate(array $data, string $directory): void
     }
 }
 
+// Fixed dates in addition to the last day of each month (Japan time).
+const MIDNIGHT_SYNC_DAYS = [1, 11, 21];
+
+function midnightSyncDue(DateTimeImmutable $now, string $trigger): bool
+{
+    $inJapan = $now->setTimezone(new DateTimeZone('Asia/Tokyo'));
+    $day = (int)$inJapan->format('j');
+    return $trigger !== 'schedule'
+        || in_array($day, MIDNIGHT_SYNC_DAYS, true)
+        || $day === (int)$inJapan->format('t');
+}
+
 if (realpath($_SERVER['SCRIPT_FILENAME']) === __FILE__) {
     $selected = $argv[1] ?? '';
-    $now = new DateTimeImmutable('first day of this month', new DateTimeZone('Asia/Tokyo'));
-    $months = $selected === '' ? array_map(fn($i)=>$now->modify("+$i month")->format('Ym'), [0,1,2]) : [$selected];
+    $now = new DateTimeImmutable('now', new DateTimeZone('Asia/Tokyo'));
+    $firstOfMonth = $now->modify('first day of this month');
+    $months = $selected === '' ? array_map(fn($i)=>$firstOfMonth->modify("+$i month")->format('Ym'), [0,1,2]) : [$selected];
     $failed = false;
     $denied = false;
     foreach ($months as $month) {
@@ -552,7 +565,9 @@ if (realpath($_SERVER['SCRIPT_FILENAME']) === __FILE__) {
             }
         }
     }
-    if (!$denied && ($selected === '' || calMonth($selected))) {
+    $midnightDue = midnightSyncDue($now, (string)getenv('GITHUB_EVENT_NAME'));
+    if (!$midnightDue) echo "ミッドナイト: 定期取得の対象日外です。\n";
+    if ($midnightDue && !$denied && ($selected === '' || calMonth($selected))) {
         try {
             require_once __DIR__ . '/midnight.php';
             $html = officialPage('extent/common/midnightboatrace/index.php', 'utm_source=chatgpt.com');
