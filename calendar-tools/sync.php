@@ -470,7 +470,7 @@ function mobileMeetings(string $html, string $month): array
             $meetings[$venue][] = compact('start','end','title');
         }
     }
-    if (count($seen) !== 24) throw new RuntimeException('スマホ版の24場を確認できません。');
+    // The mobile list omits idle venues. buildCalendar matches every in-month PC event both ways.
     return $meetings;
 }
 
