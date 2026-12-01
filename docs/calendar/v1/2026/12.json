@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202612",
-    "fetched_at": "2026-11-18T08:05:01+09:00",
+    "fetched_at": "2026-12-01T11:02:47+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
     "events": [
         {
@@ -15,7 +15,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=01&hd=20261127",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-1-20261127"
         },
@@ -129,7 +129,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=03&hd=20261126",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-3-20261126"
         },
@@ -204,7 +204,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=05&hd=20261129",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-5-20261129"
         },
@@ -264,7 +264,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=06&hd=20261128",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-6-20261128"
         },
@@ -286,7 +286,7 @@
         {
             "venue": 6,
             "venue_name": "浜名湖",
-            "title": "本命戦日刊スポーツウインターカップニッカンコム杯",
+            "title": "本命戦日刊スポーツウインターカップニッカン・コム杯",
             "start": "2026-12-20",
             "end": "2026-12-25",
             "start_known": true,
@@ -309,7 +309,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=06&hd=20261229",
             "components": [],
             "id": "meeting-6-20261229"
         },
@@ -324,7 +324,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=07&hd=20261127",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-7-20261127"
         },
@@ -432,13 +432,13 @@
             "venue_name": "常滑",
             "title": "常滑市長杯争奪２０２７新春特別競走",
             "start": "2026-12-31",
-            "end": "2027-01-04",
+            "end": "2027-01-05",
             "start_known": true,
-            "end_known": false,
+            "end_known": true,
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=08&hd=20261231",
             "components": [],
             "id": "meeting-8-20261231"
         },
@@ -483,7 +483,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=09&hd=20261229",
             "components": [],
             "id": "meeting-9-20261229"
         },
@@ -543,7 +543,7 @@
             "grade": "G3",
             "series": "ladies",
             "source_class": "is-gradeColorLady",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=11&hd=20261201",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [
                 {
                     "venue": 11,
@@ -559,7 +559,7 @@
         {
             "venue": 11,
             "venue_name": "びわこ",
-            "title": "第４１回荒法師賞",
+            "title": "日刊スポーツ杯ニッカン・コム杯争奪第４１回荒法師賞",
             "start": "2026-12-11",
             "end": "2026-12-16",
             "start_known": true,
@@ -597,7 +597,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=12&hd=20261201",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-12-20261201"
         },
@@ -659,7 +659,7 @@
             "grade": "G3",
             "series": null,
             "source_class": "is-gradeColorG3",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=13&hd=20261127",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [
                 {
                     "venue": 13,
@@ -728,7 +728,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=14&hd=20261127",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-14-20261127"
         },
@@ -773,7 +773,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=14&hd=20261228",
             "components": [],
             "id": "meeting-14-20261228"
         },
@@ -829,11 +829,11 @@
             "start": "2026-12-30",
             "end": "2027-01-04",
             "start_known": true,
-            "end_known": false,
+            "end_known": true,
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=15&hd=20261230",
             "components": [],
             "id": "meeting-15-20261230"
         },
@@ -878,7 +878,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=16&hd=20261228",
             "components": [],
             "id": "meeting-16-20261228"
         },
@@ -947,13 +947,13 @@
             "venue_name": "宮島",
             "title": "第５３回日刊スポーツ栄光楯新春広島ダービー",
             "start": "2026-12-31",
-            "end": "2027-01-04",
+            "end": "2027-01-05",
             "start_known": true,
-            "end_known": false,
+            "end_known": true,
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=17&hd=20261231",
             "components": [],
             "id": "meeting-17-20261231"
         },
@@ -1016,13 +1016,13 @@
             "venue_name": "徳山",
             "title": "九州スポーツ杯争奪西京波者決定戦",
             "start": "2026-12-31",
-            "end": "2027-01-04",
+            "end": "2027-01-05",
             "start_known": true,
-            "end_known": false,
+            "end_known": true,
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=18&hd=20261231",
             "components": [],
             "id": "meeting-18-20261231"
         },
@@ -1037,7 +1037,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=19&hd=20261129",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-19-20261129"
         },
@@ -1078,11 +1078,11 @@
             "start": "2026-12-29",
             "end": "2027-01-04",
             "start_known": true,
-            "end_known": false,
+            "end_known": true,
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=19&hd=20261229",
             "components": [],
             "id": "meeting-19-20261229"
         },
@@ -1097,7 +1097,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=20&hd=20261201",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-20-20261201"
         },
@@ -1157,7 +1157,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=21&hd=20261201",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-21-20261201"
         },
@@ -1211,7 +1211,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=21&hd=20261229",
             "components": [],
             "id": "meeting-21-20261229"
         },
@@ -1334,7 +1334,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=23&hd=20261229",
             "components": [],
             "id": "meeting-23-20261229"
         },
@@ -1397,13 +1397,13 @@
             "venue_name": "大村",
             "title": "ＭＮボートレースｉｎ大村 １１ 新春特選レース",
             "start": "2026-12-31",
-            "end": "2027-01-04",
+            "end": "2027-01-05",
             "start_known": true,
-            "end_known": false,
+            "end_known": true,
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=24&hd=20261231",
             "components": [],
             "id": "meeting-24-20261231"
         }
