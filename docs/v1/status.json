@@ -1450,50 +1450,50 @@
       }
     },
     "2026-12-02": {
-      "last_checked_at": "2026-12-02T13:58:19+09:00",
+      "last_checked_at": "2026-12-02T14:00:19+09:00",
       "status": "partial",
       "race_recovery": {
         "05/08": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         },
         "06/08": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         },
         "11/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         },
         "11/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         },
         "11/03": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         },
         "11/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         },
         "21/11": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796187499
+          "attempted_at": 1796187619
         }
       },
-      "last_success_at": "2026-12-02T13:59:09+09:00",
+      "last_success_at": "2026-12-02T14:01:08+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261202.json",
-        "http_last_modified": "Wed, 02 Dec 2026 04:54:37 GMT",
-        "etag": "\"6b0fa48d-13a721\""
+        "http_last_modified": "Wed, 02 Dec 2026 04:54:35 GMT",
+        "etag": "\"6b0fa48b-13a721\""
       },
       "sha256": "70c960912b1b0fe6204c95cf27dfcbef5f21e4da11c8ec22531ed8231038188e",
       "summary": {
@@ -1508,7 +1508,7 @@
       }
     }
   },
-  "updated_at": "2026-12-02T13:59:09+09:00",
+  "updated_at": "2026-12-02T14:01:08+09:00",
   "today_date": "2026-12-02",
   "today_available": true
 }
