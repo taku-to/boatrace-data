@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202701",
-    "fetched_at": "2026-12-01T11:03:49+09:00",
+    "fetched_at": "2026-12-02T19:53:48+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
     "events": [
         {
@@ -863,7 +863,7 @@
             "venue": 15,
             "venue_name": "丸亀",
             "title": "サンケイスポーツカップ",
-            "start": "2027-01-29",
+            "start": "2027-01-28",
             "end": "2027-02-01",
             "start_known": true,
             "end_known": true,
@@ -872,7 +872,7 @@
             "source_class": "is-gradeColorIppan",
             "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
-            "id": "meeting-15-20270129"
+            "id": "meeting-15-20270128"
         },
         {
             "venue": 16,

@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202612",
-    "fetched_at": "2026-12-01T11:02:47+09:00",
+    "fetched_at": "2026-12-02T19:52:43+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
     "events": [
         {
@@ -60,7 +60,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=02&hd=20261203",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-2-20261203"
         },
@@ -537,7 +537,7 @@
             "venue_name": "びわこ",
             "title": "オールレディース ビーナスちゃんカップ",
             "start": "2026-12-01",
-            "end": "2026-12-06",
+            "end": "2026-12-07",
             "start_known": true,
             "end_known": true,
             "grade": "G3",
@@ -549,7 +549,7 @@
                     "venue": 11,
                     "title": "オールレディース",
                     "start": "2026-12-01",
-                    "end": "2026-12-06",
+                    "end": "2026-12-07",
                     "grade": "G3",
                     "series": "ladies"
                 }
@@ -893,7 +893,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=17&hd=20261202",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-17-20261202"
         },
@@ -968,7 +968,7 @@
             "grade": "G1",
             "series": null,
             "source_class": "is-gradeColorG1",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=18&hd=20261203",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [
                 {
                     "venue": 18,
@@ -1280,7 +1280,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=23&hd=20261203",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-23-20261203"
         },
@@ -1349,7 +1349,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=24&hd=20261203",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-24-20261203"
         },
