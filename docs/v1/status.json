@@ -1450,52 +1450,37 @@
       }
     },
     "2026-12-02": {
-      "last_checked_at": "2026-12-02T13:06:18+09:00",
+      "last_checked_at": "2026-12-02T13:08:17+09:00",
       "status": "partial",
       "race_recovery": {
-        "05/06": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796184378
-        },
-        "06/06": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796184378
-        },
         "11/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796184378
+          "attempted_at": 1796184497
         },
         "11/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796184378
+          "attempted_at": 1796184497
         },
         "13/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796184378
-        },
-        "21/09": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796184378
+          "attempted_at": 1796184497
         }
       },
-      "last_success_at": "2026-12-02T13:07:01+09:00",
+      "last_success_at": "2026-12-02T13:08:41+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261202.json",
-        "http_last_modified": "Wed, 02 Dec 2026 03:59:50 GMT",
-        "etag": "\"6b0f97b6-13862c\""
+        "http_last_modified": "Wed, 02 Dec 2026 04:04:44 GMT",
+        "etag": "\"6b0f98dc-138e3e\""
       },
-      "sha256": "140eea5f70d06edab82599f3771a4f9e433698af889f9b7a486e07d887b61668",
+      "sha256": "4cd883b687e6142af13c70570c5d24dcce429e86076f3578f19810fa589ffe57",
       "summary": {
         "stadium_count": 12,
         "race_count": 144,
         "with_preview_count": 144,
-        "with_result_count": 38,
+        "with_result_count": 41,
         "grade_race_counts": {
           "G3": 24,
           "一般": 120
@@ -1503,7 +1488,7 @@
       }
     }
   },
-  "updated_at": "2026-12-02T13:07:01+09:00",
+  "updated_at": "2026-12-02T13:08:41+09:00",
   "today_date": "2026-12-02",
   "today_available": true
 }
