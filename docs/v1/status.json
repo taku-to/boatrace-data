@@ -1450,85 +1450,85 @@
       }
     },
     "2026-12-02": {
-      "last_checked_at": "2026-12-02T15:49:28+09:00",
+      "last_checked_at": "2026-12-02T15:51:38+09:00",
       "status": "partial",
       "race_recovery": {
         "11/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/03": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/04": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/07": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/08": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/09": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/10": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796194169
+          "attempted_at": 1796194298
         },
         "11/11": {
           "reason": "missing_result",
-          "state": "pending",
-          "attempted_at": 1796194047
+          "state": "awaiting_official",
+          "attempted_at": 1796194298
         },
         "11/12": {
           "reason": "missing_result",
-          "state": "pending",
-          "attempted_at": 1796194047
+          "state": "awaiting_official",
+          "attempted_at": 1796194298
         },
         "13/11": {
           "reason": "missing_result",
-          "state": "awaiting_official",
+          "state": "pending",
           "attempted_at": 1796194169
         },
         "17/12": {
           "reason": "missing_result",
-          "state": "awaiting_official",
+          "state": "pending",
           "attempted_at": 1796194169
         }
       },
-      "last_success_at": "2026-12-02T15:50:47+09:00",
+      "last_success_at": "2026-12-02T15:52:57+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261202.json",
-        "http_last_modified": "Wed, 02 Dec 2026 06:45:03 GMT",
-        "etag": "\"6b0fbe6f-13dcf6\""
+        "http_last_modified": "Wed, 02 Dec 2026 06:45:05 GMT",
+        "etag": "\"6b0fbe71-13dcf6\""
       },
       "sha256": "31b0f5cbfc953ec1d1497f8bdb14a97c36a626f649290e60be34744fdb53d789",
       "summary": {
@@ -1543,7 +1543,7 @@
       }
     }
   },
-  "updated_at": "2026-12-02T15:50:47+09:00",
+  "updated_at": "2026-12-02T15:52:57+09:00",
   "today_date": "2026-12-02",
   "today_available": true
 }
