@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202612",
-    "fetched_at": "2026-12-02T19:52:43+09:00",
+    "fetched_at": "2026-12-04T00:04:42+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
     "events": [
         {
@@ -393,7 +393,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=08&hd=20261204",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-8-20261204"
         },
@@ -619,7 +619,7 @@
         {
             "venue": 12,
             "venue_name": "住之江",
-            "title": "第１５回クイーンズクライマックス／ＱＣシリーズ",
+            "title": "第１５回クイーンズクライマックス／Ｇ３ＱＣシリーズ",
             "start": "2026-12-26",
             "end": "2026-12-31",
             "start_known": true,
@@ -627,7 +627,7 @@
             "grade": "G1",
             "series": null,
             "source_class": "is-gradeColorG1",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=12&hd=20261226",
             "components": [
                 {
                     "venue": 12,
@@ -1226,7 +1226,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=22&hd=20261204",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-22-20261204"
         },
@@ -1364,7 +1364,7 @@
             "grade": "SG",
             "series": null,
             "source_class": "is-gradeColorSG",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=24&hd=20261215",
             "components": [
                 {
                     "venue": 24,
