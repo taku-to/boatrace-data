@@ -1533,47 +1533,21 @@
       }
     },
     "2026-12-03": {
-      "last_checked_at": "2026-12-03T16:14:19+09:00",
-      "status": "partial",
-      "race_recovery": {
-        "02/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796282060
-        },
-        "06/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796282060
-        },
-        "11/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796282060
-        },
-        "12/02": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796282060
-        },
-        "18/11": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796282060
-        }
-      },
-      "last_success_at": "2026-12-03T16:14:57+09:00",
+      "last_checked_at": "2026-12-03T16:16:17+09:00",
+      "status": "ok",
+      "race_recovery": {},
+      "last_success_at": "2026-12-03T16:16:17+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261203.json",
-        "http_last_modified": "Thu, 03 Dec 2026 07:04:32 GMT",
-        "etag": "\"6b111480-141cf6\""
+        "http_last_modified": "Thu, 03 Dec 2026 07:15:17 GMT",
+        "etag": "\"6b111705-142913\""
       },
-      "sha256": "364ad771ab97f61b1bbcfc2a5c02b290a079cb0e08eb07ba40e386ac2c5fa7c9",
+      "sha256": "cb06552aab8f9588d0defe359b208f25a512dc05d72e948be1eed4be2e37ecb4",
       "summary": {
         "stadium_count": 12,
         "race_count": 144,
         "with_preview_count": 144,
-        "with_result_count": 96,
+        "with_result_count": 101,
         "grade_race_counts": {
           "G1": 12,
           "G3": 12,
@@ -1582,7 +1556,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03T16:14:57+09:00",
+  "updated_at": "2026-12-03T16:16:17+09:00",
   "today_date": "2026-12-03",
   "today_available": true
 }
