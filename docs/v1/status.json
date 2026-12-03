@@ -1533,45 +1533,50 @@
       }
     },
     "2026-12-03": {
-      "last_checked_at": "2026-12-03T15:36:20+09:00",
+      "last_checked_at": "2026-12-03T15:38:18+09:00",
       "status": "partial",
       "race_recovery": {
         "02/11": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796279780
+          "attempted_at": 1796279898
         },
         "05/11": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796279780
+          "attempted_at": 1796279898
         },
         "06/11": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796279780
+          "attempted_at": 1796279898
+        },
+        "12/01": {
+          "reason": "missing_result",
+          "state": "awaiting_official",
+          "attempted_at": 1796279898
         },
         "18/10": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796279780
+          "attempted_at": 1796279898
         },
         "20/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796279780
+          "attempted_at": 1796279898
         },
         "24/01": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796279780
+          "attempted_at": 1796279898
         }
       },
-      "last_success_at": "2026-12-03T15:37:03+09:00",
+      "last_success_at": "2026-12-03T15:39:07+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261203.json",
-        "http_last_modified": "Thu, 03 Dec 2026 06:34:54 GMT",
-        "etag": "\"6b110d8e-13ffa7\""
+        "http_last_modified": "Thu, 03 Dec 2026 06:34:53 GMT",
+        "etag": "\"6b110d8d-13ffa7\""
       },
       "sha256": "ceb384da548fa66712020c2bb9b81ba02900658e2a94b55c3ba2d212e3eca762",
       "summary": {
@@ -1587,7 +1592,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03T15:37:03+09:00",
+  "updated_at": "2026-12-03T15:39:07+09:00",
   "today_date": "2026-12-03",
   "today_available": true
 }
