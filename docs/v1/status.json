@@ -1556,47 +1556,27 @@
       }
     },
     "2026-12-04": {
-      "last_checked_at": "2026-12-04T15:14:19+09:00",
+      "last_checked_at": "2026-12-04T15:16:19+09:00",
       "status": "partial",
       "race_recovery": {
-        "02/10": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796364859
-        },
-        "05/10": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796364859
-        },
-        "08/10": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796364859
-        },
         "11/10": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796364859
-        },
-        "22/09": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796364859
+          "attempted_at": 1796364980
         }
       },
-      "last_success_at": "2026-12-04T15:14:56+09:00",
+      "last_success_at": "2026-12-04T15:16:32+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261204.json",
-        "http_last_modified": "Fri, 04 Dec 2026 06:04:16 GMT",
-        "etag": "\"6b1257e0-159ecd\""
+        "http_last_modified": "Fri, 04 Dec 2026 06:14:23 GMT",
+        "etag": "\"6b125a3f-15a8bc\""
       },
-      "sha256": "dfe34ffb94c30057fa2b3d1087df2174d2a431ae8029c279943994a54a03de94",
+      "sha256": "79723af29749e1c63606a8c7f0b4fe86567248802e3384f4aefffd0704d98be8",
       "summary": {
         "stadium_count": 13,
         "race_count": 156,
         "with_preview_count": 156,
-        "with_result_count": 87,
+        "with_result_count": 91,
         "grade_race_counts": {
           "G1": 12,
           "G3": 12,
@@ -1605,7 +1585,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04T15:14:56+09:00",
+  "updated_at": "2026-12-04T15:16:32+09:00",
   "today_date": "2026-12-04",
   "today_available": true
 }
