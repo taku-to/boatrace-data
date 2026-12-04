@@ -1556,52 +1556,21 @@
       }
     },
     "2026-12-04": {
-      "last_checked_at": "2026-12-04T16:14:19+09:00",
-      "status": "partial",
-      "race_recovery": {
-        "02/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796368459
-        },
-        "08/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796368459
-        },
-        "11/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796368459
-        },
-        "12/02": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796368459
-        },
-        "18/11": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796368459
-        },
-        "22/11": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796368459
-        }
-      },
-      "last_success_at": "2026-12-04T16:15:02+09:00",
+      "last_checked_at": "2026-12-04T16:16:17+09:00",
+      "status": "ok",
+      "race_recovery": {},
+      "last_success_at": "2026-12-04T16:16:17+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261204.json",
-        "http_last_modified": "Fri, 04 Dec 2026 07:09:43 GMT",
-        "etag": "\"6b126737-15cf41\""
+        "http_last_modified": "Fri, 04 Dec 2026 07:14:23 GMT",
+        "etag": "\"6b12684f-15dddc\""
       },
-      "sha256": "1434ab5bf5dc4558db20fc1bf215174693ea8e52d5aed78c07024c0c2b378e0d",
+      "sha256": "d9f05834b7ce7a38b6249b6e6477122c45d71d76c086e226bbeae70cab4c271f",
       "summary": {
         "stadium_count": 13,
         "race_count": 156,
         "with_preview_count": 156,
-        "with_result_count": 106,
+        "with_result_count": 112,
         "grade_race_counts": {
           "G1": 12,
           "G3": 12,
@@ -1610,7 +1579,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04T16:15:02+09:00",
+  "updated_at": "2026-12-04T16:16:17+09:00",
   "today_date": "2026-12-04",
   "today_available": true
 }
