@@ -1556,40 +1556,45 @@
       }
     },
     "2026-12-04": {
-      "last_checked_at": "2026-12-04T16:02:19+09:00",
+      "last_checked_at": "2026-12-04T16:04:16+09:00",
       "status": "partial",
       "race_recovery": {
         "05/12": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796367739
+          "attempted_at": 1796367857
         },
         "12/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796367739
+          "attempted_at": 1796367857
         },
         "18/11": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796367739
+          "attempted_at": 1796367857
         },
         "20/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796367739
+          "attempted_at": 1796367857
+        },
+        "22/11": {
+          "reason": "missing_result",
+          "state": "awaiting_official",
+          "attempted_at": 1796367857
         },
         "24/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796367739
+          "attempted_at": 1796367857
         }
       },
-      "last_success_at": "2026-12-04T16:02:56+09:00",
+      "last_success_at": "2026-12-04T16:04:59+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261204.json",
-        "http_last_modified": "Fri, 04 Dec 2026 06:54:37 GMT",
-        "etag": "\"6b1263ad-15c7d8\""
+        "http_last_modified": "Fri, 04 Dec 2026 06:54:35 GMT",
+        "etag": "\"6b1263ab-15c7d8\""
       },
       "sha256": "a1af16525276ec379ac3dd39b52a9b9de46ba4143b3d741e4424759a01f90780",
       "summary": {
@@ -1605,7 +1610,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04T16:02:56+09:00",
+  "updated_at": "2026-12-04T16:04:59+09:00",
   "today_date": "2026-12-04",
   "today_available": true
 }
