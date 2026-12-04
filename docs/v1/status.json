@@ -1556,45 +1556,45 @@
       }
     },
     "2026-12-04": {
-      "last_checked_at": "2026-12-04T11:42:19+09:00",
+      "last_checked_at": "2026-12-04T11:44:19+09:00",
       "status": "partial",
       "race_recovery": {
         "05/03": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796352139
+          "attempted_at": 1796352260
         },
         "11/03": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796352139
+          "attempted_at": 1796352260
         },
         "17/04": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796352139
+          "attempted_at": 1796352260
         },
         "21/07": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796352139
+          "attempted_at": 1796352260
         },
         "22/02": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796352139
+          "attempted_at": 1796352260
         },
         "23/07": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796352139
+          "attempted_at": 1796352260
         }
       },
-      "last_success_at": "2026-12-04T11:43:02+09:00",
+      "last_success_at": "2026-12-04T11:45:03+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261204.json",
-        "http_last_modified": "Fri, 04 Dec 2026 02:34:33 GMT",
-        "etag": "\"6b1226b9-14fed6\""
+        "http_last_modified": "Fri, 04 Dec 2026 02:34:31 GMT",
+        "etag": "\"6b1226b7-14fed6\""
       },
       "sha256": "bb9d3d266873320f6b95158d95a2c8c3c01d0f82408d4357ad8c942c85d8cc62",
       "summary": {
@@ -1610,7 +1610,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04T11:43:02+09:00",
+  "updated_at": "2026-12-04T11:45:03+09:00",
   "today_date": "2026-12-04",
   "today_available": true
 }
