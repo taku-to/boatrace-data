@@ -1631,52 +1631,37 @@
       }
     },
     "2026-12-07": {
-      "last_checked_at": "2026-12-07T13:06:17+09:00",
+      "last_checked_at": "2026-12-07T13:08:17+09:00",
       "status": "partial",
       "race_recovery": {
         "03/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796616377
+          "attempted_at": 1796616497
         },
         "08/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796616377
-        },
-        "10/09": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796616377
+          "attempted_at": 1796616497
         },
         "11/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796616377
-        },
-        "18/05": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796616377
-        },
-        "22/05": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796616377
+          "attempted_at": 1796616497
         }
       },
-      "last_success_at": "2026-12-07T13:07:00+09:00",
+      "last_success_at": "2026-12-07T13:08:42+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261207.json",
-        "http_last_modified": "Mon, 07 Dec 2026 03:53:03 GMT",
-        "etag": "\"6b162d9f-120809\""
+        "http_last_modified": "Mon, 07 Dec 2026 04:07:15 GMT",
+        "etag": "\"6b1630f3-120fa9\""
       },
-      "sha256": "c77ac049eb5167c2cf9fb8708cbd5b87a5bc2f50974d1872fb97c2df7cdb4790",
+      "sha256": "9a08aba5bbbcb253c803111087070b45075cacbe59363c7e045ab1364441ad15",
       "summary": {
         "stadium_count": 11,
         "race_count": 132,
         "with_preview_count": 132,
-        "with_result_count": 45,
+        "with_result_count": 48,
         "grade_race_counts": {
           "G1": 24,
           "G3": 12,
@@ -1685,7 +1670,7 @@
       }
     }
   },
-  "updated_at": "2026-12-07T13:07:00+09:00",
+  "updated_at": "2026-12-07T13:08:42+09:00",
   "today_date": "2026-12-07",
   "today_available": true
 }
