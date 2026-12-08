@@ -1654,25 +1654,30 @@
       }
     },
     "2026-12-08": {
-      "last_checked_at": "2026-12-08T14:28:17+09:00",
+      "last_checked_at": "2026-12-08T14:30:21+09:00",
       "status": "partial",
       "race_recovery": {
         "05/09": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796707697
+          "attempted_at": 1796707821
+        },
+        "14/12": {
+          "reason": "missing_result",
+          "state": "awaiting_official",
+          "attempted_at": 1796707821
         },
         "18/08": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796707697
+          "attempted_at": 1796707821
         }
       },
-      "last_success_at": "2026-12-08T14:28:35+09:00",
+      "last_success_at": "2026-12-08T14:30:46+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261208.json",
-        "http_last_modified": "Tue, 08 Dec 2026 05:22:52 GMT",
-        "etag": "\"6b17942c-1246e2\""
+        "http_last_modified": "Tue, 08 Dec 2026 05:22:51 GMT",
+        "etag": "\"6b17942b-1246e2\""
       },
       "sha256": "31f199ac0156e73aeb38e42afa2f08b70a63ad92efa32d31a2f8770284ca13d7",
       "summary": {
@@ -1687,7 +1692,7 @@
       }
     }
   },
-  "updated_at": "2026-12-08T14:28:35+09:00",
+  "updated_at": "2026-12-08T14:30:46+09:00",
   "today_date": "2026-12-08",
   "today_available": true
 }
