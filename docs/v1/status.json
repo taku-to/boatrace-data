@@ -1654,52 +1654,32 @@
       }
     },
     "2026-12-08": {
-      "last_checked_at": "2026-12-08T16:16:17+09:00",
+      "last_checked_at": "2026-12-08T16:18:17+09:00",
       "status": "partial",
       "race_recovery": {
-        "03/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796714178
-        },
-        "07/02": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796714178
-        },
-        "08/12": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796714178
-        },
-        "18/11": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796714178
-        },
         "19/03": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796714178
+          "attempted_at": 1796714297
         },
         "22/11": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796714178
+          "attempted_at": 1796714297
         }
       },
-      "last_success_at": "2026-12-08T16:17:00+09:00",
+      "last_success_at": "2026-12-08T16:18:36+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261208.json",
-        "http_last_modified": "Tue, 08 Dec 2026 07:03:07 GMT",
-        "etag": "\"6b17abab-12842e\""
+        "http_last_modified": "Tue, 08 Dec 2026 07:17:34 GMT",
+        "etag": "\"6b17af0e-128dd9\""
       },
-      "sha256": "885a0f7c2c97f73b2bff4b57c4e66f45b500ace568bc68e51fab03670617f416",
+      "sha256": "824e015067326503014bf52b66966e7b2a0f7f4dcebce982a92d892d2dd62f2d",
       "summary": {
         "stadium_count": 11,
         "race_count": 132,
         "with_preview_count": 132,
-        "with_result_count": 94,
+        "with_result_count": 98,
         "grade_race_counts": {
           "G1": 24,
           "一般": 108
@@ -1707,7 +1687,7 @@
       }
     }
   },
-  "updated_at": "2026-12-08T16:17:00+09:00",
+  "updated_at": "2026-12-08T16:18:36+09:00",
   "today_date": "2026-12-08",
   "today_available": true
 }
