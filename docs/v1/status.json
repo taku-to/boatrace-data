@@ -1676,52 +1676,27 @@
       }
     },
     "2026-12-09": {
-      "last_checked_at": "2026-12-09T14:12:20+09:00",
+      "last_checked_at": "2026-12-09T14:14:18+09:00",
       "status": "partial",
       "race_recovery": {
-        "02/08": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796793141
-        },
-        "05/08": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796793141
-        },
-        "08/08": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796793141
-        },
-        "10/11": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796793141
-        },
         "13/08": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796793141
-        },
-        "22/07": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796793141
+          "attempted_at": 1796793258
         }
       },
-      "last_success_at": "2026-12-09T14:13:03+09:00",
+      "last_success_at": "2026-12-09T14:14:31+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261209.json",
-        "http_last_modified": "Wed, 09 Dec 2026 04:53:04 GMT",
-        "etag": "\"6b18deb0-108f9c\""
+        "http_last_modified": "Wed, 09 Dec 2026 05:12:47 GMT",
+        "etag": "\"6b18e34f-109ba5\""
       },
-      "sha256": "876296c6204e7b79df500a8019b9c4a61edf7471b6af8781d9f205b233fa56a6",
+      "sha256": "f3f789cba5f1cb9f0d2978c22d0f62cecfc32bdfe8d9f952c2ebc17cd3cee39d",
       "summary": {
         "stadium_count": 10,
         "race_count": 120,
         "with_preview_count": 120,
-        "with_result_count": 55,
+        "with_result_count": 60,
         "grade_race_counts": {
           "G1": 12,
           "一般": 108
@@ -1729,7 +1704,7 @@
       }
     }
   },
-  "updated_at": "2026-12-09T14:13:03+09:00",
+  "updated_at": "2026-12-09T14:14:31+09:00",
   "today_date": "2026-12-09",
   "today_available": true
 }
