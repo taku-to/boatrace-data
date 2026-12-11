@@ -1720,47 +1720,37 @@
       }
     },
     "2026-12-11": {
-      "last_checked_at": "2026-12-11T14:16:21+09:00",
+      "last_checked_at": "2026-12-11T14:18:20+09:00",
       "status": "partial",
       "race_recovery": {
-        "02/08": {
+        "11/09": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796966181
-        },
-        "09/08": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796966181
-        },
-        "10/11": {
-          "reason": "missing_result",
-          "state": "awaiting_official",
-          "attempted_at": 1796966181
+          "attempted_at": 1796966300
         },
         "13/08": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796966181
+          "attempted_at": 1796966300
         },
         "17/09": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796966181
+          "attempted_at": 1796966300
         }
       },
-      "last_success_at": "2026-12-11T14:16:58+09:00",
+      "last_success_at": "2026-12-11T14:18:45+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261211.json",
-        "http_last_modified": "Fri, 11 Dec 2026 05:04:45 GMT",
-        "etag": "\"6b1b846d-158c39\""
+        "http_last_modified": "Fri, 11 Dec 2026 05:17:16 GMT",
+        "etag": "\"6b1b875c-1594b9\""
       },
-      "sha256": "bc42f471741cf2afa50034c767c448790208750d13e9b57dcadde022b20adaf0",
+      "sha256": "ea43c351d268584795203d141149b8bef5c6fa606d34325202cc8f194e4fda4d",
       "summary": {
         "stadium_count": 13,
         "race_count": 156,
         "with_preview_count": 156,
-        "with_result_count": 84,
+        "with_result_count": 87,
         "grade_race_counts": {
           "G1": 12,
           "一般": 144
@@ -1768,7 +1758,7 @@
       }
     }
   },
-  "updated_at": "2026-12-11T14:16:58+09:00",
+  "updated_at": "2026-12-11T14:18:45+09:00",
   "today_date": "2026-12-11",
   "today_available": true
 }
