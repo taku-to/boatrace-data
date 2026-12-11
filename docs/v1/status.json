@@ -1720,56 +1720,56 @@
       }
     },
     "2026-12-11": {
-      "last_checked_at": "2026-12-11T13:00:36+09:00",
+      "last_checked_at": "2026-12-11T13:02:57+09:00",
       "status": "partial",
       "race_recovery": {
         "02/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "05/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "09/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "10/09": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "11/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "13/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "16/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "17/06": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         },
         "21/09": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1796961636
+          "attempted_at": 1796961777
         }
       },
-      "last_success_at": "2026-12-11T13:01:36+09:00",
+      "last_success_at": "2026-12-11T13:03:58+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261211.json",
         "http_last_modified": "Fri, 11 Dec 2026 03:43:33 GMT",
@@ -1788,7 +1788,7 @@
       }
     }
   },
-  "updated_at": "2026-12-11T13:01:36+09:00",
+  "updated_at": "2026-12-11T13:03:58+09:00",
   "today_date": "2026-12-11",
   "today_available": true
 }
