@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/time_slots.php';
 
 /** 公式場コード（1〜24）をキーにした会場名。 */
 const BOAT_RACE_VENUES = [
@@ -421,8 +422,12 @@ final class CalendarDenied extends RuntimeException {}
 /** Cache responses for this run only. Never retry denied requests. */
 function officialPage(string $page, string $query): string
 {
+    return fetchCalendarUrl("https://www.boatrace.jp/$page?$query");
+}
+
+function fetchCalendarUrl(string $url): string
+{
     static $pages = [];
-    $url = "https://www.boatrace.jp/$page?$query";
     if (isset($pages[$url])) return $pages[$url];
     if ($pages) sleep(1);
     $process = proc_open(['curl','--disable','--silent','--show-error','--proto','=https',
@@ -512,12 +517,13 @@ function buildCalendar(string $month, callable $fetch): array
         'holidays'=>$table['holidays'], 'warnings'=>[]];
 }
 
-function saveCandidate(array $data, string $directory): void
+function saveCandidate(array $data, string $directory, ?callable $slotFetcher = null): void
 {
     $m = $data['month'];
     $dir = $directory.'/'.substr($m,0,4);
     $path = $dir.'/'.substr($m,4,2).'.json';
     $old = is_file($path) ? json_decode(file_get_contents($path), true, 512, JSON_THROW_ON_ERROR) : [];
+    $data = attachTimeSlots($data, $old, $slotFetcher ?? 'fetchCalendarUrl');
     $before = array_column($old['events'] ?? [], null, 'id');
     $after = array_column($data['events'], null, 'id');
     $changed = count(array_filter(array_intersect_key($after,$before), fn($e)=>$e != $before[$e['id']]));
