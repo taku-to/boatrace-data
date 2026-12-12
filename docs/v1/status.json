@@ -1742,59 +1742,35 @@
       }
     },
     "2026-12-12": {
-      "last_checked_at": "2026-12-12T16:34:27+09:00",
+      "last_checked_at": "2026-12-12T16:36:22+09:00",
       "status": "partial",
       "race_recovery": {
-        "09/12": {
+        "12/03": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1797059778,
-          "verified_at": 1797059778
-        },
-        "13/12": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797060379,
-          "verified_at": 1797060379
-        },
-        "16/12": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797060259,
-          "verified_at": 1797060259
-        },
-        "19/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797060147,
-          "verified_at": 1797060147
-        },
-        "20/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797060019,
-          "verified_at": 1797060019
+          "attempted_at": 1797060983,
+          "verified_at": 1797060983
         }
       },
-      "last_success_at": "2026-12-12T16:34:27+09:00",
+      "last_success_at": "2026-12-12T16:36:24+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261212.json",
-        "http_last_modified": "Sat, 12 Dec 2026 07:13:00 GMT",
-        "etag": "\"6b1cf3fc-17a2c3\""
+        "http_last_modified": "Sat, 12 Dec 2026 07:35:57 GMT",
+        "etag": "\"6b1cf95d-17b233\""
       },
-      "sha256": "56334b735ce7eeedb377ac5baf73a48963393985182b630dfa293d1a01015fe4",
+      "sha256": "a37f6ae69889ae82d652cf232eacfe490904ef7811cb80cf9f98ba03adedc1dd",
       "summary": {
         "stadium_count": 14,
         "race_count": 168,
         "with_preview_count": 168,
-        "with_result_count": 140,
+        "with_result_count": 141,
         "grade_race_counts": {
           "一般": 168
         }
       }
     }
   },
-  "updated_at": "2026-12-12T16:34:27+09:00",
+  "updated_at": "2026-12-12T16:36:24+09:00",
   "today_date": "2026-12-12",
   "today_available": true
 }
