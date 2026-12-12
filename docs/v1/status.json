@@ -1742,7 +1742,7 @@
       }
     },
     "2026-12-12": {
-      "last_checked_at": "2026-12-12T13:12:26+09:00",
+      "last_checked_at": "2026-12-12T13:14:28+09:00",
       "status": "partial",
       "race_recovery": {
         "02/06": {
@@ -1751,11 +1751,11 @@
           "attempted_at": 1797048628,
           "verified_at": 1797048628
         },
-        "05/06": {
+        "06/06": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1797048020,
-          "verified_at": 1797048020
+          "attempted_at": 1797048868,
+          "verified_at": 1797048868
         },
         "09/06": {
           "reason": "missing_result",
@@ -1763,44 +1763,32 @@
           "attempted_at": 1797048378,
           "verified_at": 1797048378
         },
-        "13/06": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797048138,
-          "verified_at": 1797048138
-        },
         "16/05": {
           "reason": "missing_result",
           "state": "verified",
           "attempted_at": 1797048020,
           "verified_at": 1797048020
-        },
-        "23/10": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797048501,
-          "verified_at": 1797048501
         }
       },
-      "last_success_at": "2026-12-12T13:12:26+09:00",
+      "last_success_at": "2026-12-12T13:14:29+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261212.json",
-        "http_last_modified": "Sat, 12 Dec 2026 04:03:38 GMT",
-        "etag": "\"6b1cc79a-16f8c9\""
+        "http_last_modified": "Sat, 12 Dec 2026 04:13:22 GMT",
+        "etag": "\"6b1cc9e2-170078\""
       },
-      "sha256": "20124aad6280bbf6cfbadf2e107e1c337cc51f4bc4aee9eac1863692aace38f3",
+      "sha256": "88eea0ec928afd46c605229a611b8288db4c7401ad905b329a7a5e749febb924",
       "summary": {
         "stadium_count": 14,
         "race_count": 168,
         "with_preview_count": 168,
-        "with_result_count": 74,
+        "with_result_count": 75,
         "grade_race_counts": {
           "一般": 168
         }
       }
     }
   },
-  "updated_at": "2026-12-12T13:12:26+09:00",
+  "updated_at": "2026-12-12T13:14:29+09:00",
   "today_date": "2026-12-12",
   "today_available": true
 }
