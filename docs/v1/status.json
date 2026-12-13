@@ -1763,15 +1763,9 @@
       }
     },
     "2026-12-13": {
-      "last_checked_at": "2026-12-13T14:02:19+09:00",
+      "last_checked_at": "2026-12-13T14:04:20+09:00",
       "status": "partial",
       "race_recovery": {
-        "03/07": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797137179,
-          "verified_at": 1797137179
-        },
         "06/08": {
           "reason": "missing_result",
           "state": "verified",
@@ -1784,12 +1778,6 @@
           "attempted_at": 1797138139,
           "verified_at": 1797138139
         },
-        "11/08": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797137540,
-          "verified_at": 1797137540
-        },
         "16/07": {
           "reason": "missing_result",
           "state": "verified",
@@ -1801,27 +1789,15 @@
           "state": "verified",
           "attempted_at": 1797137658,
           "verified_at": 1797137658
-        },
-        "21/11": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797137900,
-          "verified_at": 1797137900
-        },
-        "22/07": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797137658,
-          "verified_at": 1797137658
         }
       },
-      "last_success_at": "2026-12-13T14:02:20+09:00",
+      "last_success_at": "2026-12-13T14:04:21+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261213.json",
-        "http_last_modified": "Sun, 13 Dec 2026 04:53:33 GMT",
-        "etag": "\"6b1e24cd-1c150c\""
+        "http_last_modified": "Sun, 13 Dec 2026 05:03:26 GMT",
+        "etag": "\"6b1e271e-1c1fbe\""
       },
-      "sha256": "e74851be40b0b5cea937c01cefddbf0beaac79c816c557fab263089094948dce",
+      "sha256": "1cc64c89cd5e0798357f218b4857132b9079d7ed540237d6e40a84185344fd96",
       "summary": {
         "stadium_count": 17,
         "race_count": 204,
@@ -1834,7 +1810,7 @@
       }
     }
   },
-  "updated_at": "2026-12-13T14:02:20+09:00",
+  "updated_at": "2026-12-13T14:04:21+09:00",
   "today_date": "2026-12-13",
   "today_available": true
 }
