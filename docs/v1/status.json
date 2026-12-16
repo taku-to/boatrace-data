@@ -1830,7 +1830,7 @@
       }
     },
     "2026-12-16": {
-      "last_checked_at": "2026-12-16T11:52:19+09:00",
+      "last_checked_at": "2026-12-16T11:54:20+09:00",
       "status": "partial",
       "race_recovery": {
         "03/02": {
@@ -1850,39 +1850,15 @@
           "state": "verified",
           "attempted_at": 1797389421,
           "verified_at": 1797389421
-        },
-        "11/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797389060,
-          "verified_at": 1797389060
-        },
-        "13/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797388829,
-          "verified_at": 1797388829
-        },
-        "17/04": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797389300,
-          "verified_at": 1797389300
-        },
-        "18/07": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797388939,
-          "verified_at": 1797388939
         }
       },
-      "last_success_at": "2026-12-16T11:52:20+09:00",
+      "last_success_at": "2026-12-16T11:54:20+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261216.json",
-        "http_last_modified": "Wed, 16 Dec 2026 02:43:52 GMT",
-        "etag": "\"6b21fae8-16b6e8\""
+        "http_last_modified": "Wed, 16 Dec 2026 02:53:41 GMT",
+        "etag": "\"6b21fd35-16c16c\""
       },
-      "sha256": "adfd5f6aea4509db62237f85508f3abaddbec811126e78c423315720aba4c571",
+      "sha256": "46a5dc4e2ad485322f9e25c839ff3926d58a825cdb9b41e5caacbf95fabb4b4f",
       "summary": {
         "stadium_count": 14,
         "race_count": 168,
@@ -1896,7 +1872,7 @@
       }
     }
   },
-  "updated_at": "2026-12-16T11:52:20+09:00",
+  "updated_at": "2026-12-16T11:54:20+09:00",
   "today_date": "2026-12-16",
   "today_available": true
 }
