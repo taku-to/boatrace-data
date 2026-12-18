@@ -1876,52 +1876,34 @@
       }
     },
     "2026-12-18": {
-      "last_checked_at": "2026-12-18T10:52:26+09:00",
+      "last_checked_at": "2026-12-18T10:54:23+09:00",
       "status": "partial",
       "race_recovery": {
-        "08/01": {
+        "16/01": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1797557422,
-          "verified_at": 1797557422
-        },
-        "10/05": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797558504,
-          "verified_at": 1797558504
-        },
-        "13/01": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797558264,
-          "verified_at": 1797558264
+          "attempted_at": 1797558863,
+          "verified_at": 1797558863
         },
         "17/02": {
           "reason": "missing_result",
           "state": "verified",
           "attempted_at": 1797558746,
           "verified_at": 1797558746
-        },
-        "21/05": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797558148,
-          "verified_at": 1797558148
         }
       },
-      "last_success_at": "2026-12-18T10:52:28+09:00",
+      "last_success_at": "2026-12-18T10:54:25+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261218.json",
-        "http_last_modified": "Fri, 18 Dec 2026 01:43:06 GMT",
-        "etag": "\"6b248faa-14db25\""
+        "http_last_modified": "Fri, 18 Dec 2026 01:53:13 GMT",
+        "etag": "\"6b249209-14e552\""
       },
-      "sha256": "99fc60568c2a27bbb38681a1ec694f132aace20ee0a8aef9105503281fd96ded",
+      "sha256": "fb419e4d95ef68d3f21a062f1f37986e56c20a9a7136a04c0bad4d158d7cc0ec",
       "summary": {
         "stadium_count": 13,
         "race_count": 156,
         "with_preview_count": 156,
-        "with_result_count": 20,
+        "with_result_count": 21,
         "grade_race_counts": {
           "G3": 12,
           "SG": 12,
@@ -1930,7 +1912,7 @@
       }
     }
   },
-  "updated_at": "2026-12-18T10:52:28+09:00",
+  "updated_at": "2026-12-18T10:54:25+09:00",
   "today_date": "2026-12-18",
   "today_available": true
 }
