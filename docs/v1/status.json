@@ -1899,21 +1899,9 @@
       }
     },
     "2026-12-19": {
-      "last_checked_at": "2026-12-19T12:22:27+09:00",
+      "last_checked_at": "2026-12-19T12:24:25+09:00",
       "status": "partial",
       "race_recovery": {
-        "02/04": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797650183,
-          "verified_at": 1797650183
-        },
-        "09/04": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797649825,
-          "verified_at": 1797649825
-        },
         "10/08": {
           "reason": "missing_result",
           "state": "verified",
@@ -1931,27 +1919,15 @@
           "state": "verified",
           "attempted_at": 1797649585,
           "verified_at": 1797649585
-        },
-        "17/05": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797649945,
-          "verified_at": 1797649945
-        },
-        "21/08": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797650067,
-          "verified_at": 1797650067
         }
       },
-      "last_success_at": "2026-12-19T12:22:29+09:00",
+      "last_success_at": "2026-12-19T12:24:25+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261219.json",
-        "http_last_modified": "Sat, 19 Dec 2026 03:13:18 GMT",
-        "etag": "\"6b25f64e-138d60\""
+        "http_last_modified": "Sat, 19 Dec 2026 03:23:09 GMT",
+        "etag": "\"6b25f89d-139757\""
       },
-      "sha256": "338433e28a3d9e1996b95aa61388314d04edfca44d9994ee126aa2e60362ba42",
+      "sha256": "bba42f3e06f79185aae524d28369f4471ca6cc47594802369ea41f3204bb1cce",
       "summary": {
         "stadium_count": 12,
         "race_count": 144,
@@ -1965,7 +1941,7 @@
       }
     }
   },
-  "updated_at": "2026-12-19T12:22:29+09:00",
+  "updated_at": "2026-12-19T12:24:25+09:00",
   "today_date": "2026-12-19",
   "today_available": true
 }
