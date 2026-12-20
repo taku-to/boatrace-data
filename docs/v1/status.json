@@ -1922,32 +1922,14 @@
       }
     },
     "2026-12-20": {
-      "last_checked_at": "2026-12-20T13:22:24+09:00",
+      "last_checked_at": "2026-12-20T13:24:24+09:00",
       "status": "partial",
       "race_recovery": {
-        "02/06": {
+        "21/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1797739823,
-          "verified_at": 1797739823
-        },
-        "09/06": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797739947,
-          "verified_at": 1797739947
-        },
-        "13/06": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797740307,
-          "verified_at": 1797740307
-        },
-        "14/10": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797740079,
-          "verified_at": 1797740079
+          "attempted_at": 1797740664,
+          "verified_at": 1797740664
         },
         "23/10": {
           "reason": "missing_result",
@@ -1956,18 +1938,18 @@
           "verified_at": 1797740424
         }
       },
-      "last_success_at": "2026-12-20T13:22:24+09:00",
+      "last_success_at": "2026-12-20T13:24:26+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261220.json",
-        "http_last_modified": "Sun, 20 Dec 2026 04:13:26 GMT",
-        "etag": "\"6b2755e6-170d43\""
+        "http_last_modified": "Sun, 20 Dec 2026 04:23:13 GMT",
+        "etag": "\"6b275831-17177c\""
       },
-      "sha256": "ddd08378350a3b26c1099e18940a85e06c8b546850578a9a64cc4dd3fa563e7a",
+      "sha256": "22b234dc1c31991537d6a5b526a14463403d84de48643d73a8047f90df8d7e89",
       "summary": {
         "stadium_count": 14,
         "race_count": 168,
         "with_preview_count": 168,
-        "with_result_count": 77,
+        "with_result_count": 78,
         "grade_race_counts": {
           "G3": 24,
           "SG": 12,
@@ -1976,7 +1958,7 @@
       }
     }
   },
-  "updated_at": "2026-12-20T13:22:24+09:00",
+  "updated_at": "2026-12-20T13:24:26+09:00",
   "today_date": "2026-12-20",
   "today_available": true
 }
