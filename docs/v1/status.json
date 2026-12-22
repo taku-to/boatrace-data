@@ -1967,9 +1967,15 @@
       }
     },
     "2026-12-22": {
-      "last_checked_at": "2026-12-22T12:42:23+09:00",
+      "last_checked_at": "2026-12-22T12:44:28+09:00",
       "status": "partial",
       "race_recovery": {
+        "02/05": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1797911068,
+          "verified_at": 1797911068
+        },
         "08/06": {
           "reason": "missing_result",
           "state": "verified",
@@ -1987,32 +1993,20 @@
           "state": "verified",
           "attempted_at": 1797910609,
           "verified_at": 1797910609
-        },
-        "21/08": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797910367,
-          "verified_at": 1797910367
-        },
-        "23/08": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1797910225,
-          "verified_at": 1797910225
         }
       },
-      "last_success_at": "2026-12-22T12:42:25+09:00",
+      "last_success_at": "2026-12-22T12:44:30+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261222.json",
-        "http_last_modified": "Tue, 22 Dec 2026 03:33:18 GMT",
-        "etag": "\"6b29ef7e-1383c8\""
+        "http_last_modified": "Tue, 22 Dec 2026 03:43:01 GMT",
+        "etag": "\"6b29f1c5-1388f2\""
       },
-      "sha256": "9ded1e6e36c32d1341ffefac12ad244de6683ce36b68a12139f9597aacf9192d",
+      "sha256": "af4c35208843070cb5b3daca12dcb9576857d5356d480f75c0ba72ee3bbb0859",
       "summary": {
         "stadium_count": 12,
         "race_count": 144,
         "with_preview_count": 144,
-        "with_result_count": 44,
+        "with_result_count": 45,
         "grade_race_counts": {
           "G3": 24,
           "一般": 120
@@ -2020,7 +2014,7 @@
       }
     }
   },
-  "updated_at": "2026-12-22T12:42:25+09:00",
+  "updated_at": "2026-12-22T12:44:30+09:00",
   "today_date": "2026-12-22",
   "today_available": true
 }
