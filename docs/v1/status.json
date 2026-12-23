@@ -1989,9 +1989,15 @@
       }
     },
     "2026-12-23": {
-      "last_checked_at": "2026-12-23T12:14:25+09:00",
+      "last_checked_at": "2026-12-23T12:16:30+09:00",
       "status": "partial",
       "race_recovery": {
+        "02/04": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1797995790,
+          "verified_at": 1797995790
+        },
         "09/04": {
           "reason": "missing_result",
           "state": "verified",
@@ -2005,18 +2011,18 @@
           "verified_at": 1797995665
         }
       },
-      "last_success_at": "2026-12-23T12:14:26+09:00",
+      "last_success_at": "2026-12-23T12:16:31+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261223.json",
         "http_last_modified": "Wed, 23 Dec 2026 03:13:47 GMT",
         "etag": "\"6b2b3c6b-16ca4e\""
       },
-      "sha256": "2a7c745faf102f5a996962da5c6d8ef9a0844712cdfeb1a151781956c0a8bdc0",
+      "sha256": "2aba874b87ce44ed6f6bce73da5f11bac618146b3d44b365d278d916b2be5dce",
       "summary": {
         "stadium_count": 14,
         "race_count": 168,
         "with_preview_count": 168,
-        "with_result_count": 47,
+        "with_result_count": 48,
         "grade_race_counts": {
           "G3": 24,
           "一般": 144
@@ -2024,7 +2030,7 @@
       }
     }
   },
-  "updated_at": "2026-12-23T12:14:26+09:00",
+  "updated_at": "2026-12-23T12:16:31+09:00",
   "today_date": "2026-12-23",
   "today_available": true
 }
