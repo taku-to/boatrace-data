@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202702",
-    "fetched_at": "2026-12-24T04:01:32+09:00",
+    "fetched_at": "2026-12-25T03:46:29+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
     "events": [
         {
@@ -88,7 +88,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=02&hd=20270211",
             "components": [],
             "id": "meeting-2-20270211",
             "time_slot": "day"
@@ -152,7 +152,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=03&hd=20270211",
             "components": [],
             "id": "meeting-3-20270211",
             "time_slot": "day"
@@ -257,7 +257,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=05&hd=20270208",
             "components": [],
             "id": "meeting-5-20270208",
             "time_slot": "day"
@@ -339,7 +339,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=06&hd=20270214",
             "components": [],
             "id": "meeting-6-20270214",
             "time_slot": "day"
@@ -435,7 +435,7 @@
             "grade": "G3",
             "series": "ladies",
             "source_class": "is-gradeColorLady",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=10&hd=20270208",
             "components": [
                 {
                     "venue": 10,
@@ -492,7 +492,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=11&hd=20270208",
             "components": [],
             "id": "meeting-11-20270208",
             "time_slot": "day"
@@ -565,7 +565,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=12&hd=20270210",
             "components": [],
             "id": "meeting-12-20270210",
             "time_slot": "night"
@@ -629,7 +629,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=14&hd=20270213",
             "components": [],
             "id": "meeting-14-20270213",
             "time_slot": "morning"
@@ -816,7 +816,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=17&hd=20270210",
             "components": [],
             "id": "meeting-17-20270210",
             "time_slot": "day"
@@ -880,7 +880,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=19&hd=20270210",
             "components": [],
             "id": "meeting-19-20270210",
             "time_slot": "night"
@@ -1106,7 +1106,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=23&hd=20270214",
             "components": [],
             "id": "meeting-23-20270214",
             "time_slot": "morning"
@@ -1154,7 +1154,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=24&hd=20270210",
             "components": [],
             "id": "meeting-24-20270210",
             "time_slot": "night"
