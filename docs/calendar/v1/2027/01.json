@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202701",
-    "fetched_at": "2026-12-25T03:46:03+09:00",
+    "fetched_at": "2026-12-26T03:45:40+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
     "events": [
         {
@@ -249,7 +249,7 @@
         {
             "venue": 5,
             "venue_name": "多摩川",
-            "title": "第６回内山信二杯ＳＰＥＥＤＫＩＮＧＭＥＭＯＲＩＡＬ",
+            "title": "第６回内山信二杯ＳＰＥＥＤＫＩＮＧＭｅｍｏｒｉａｌ",
             "start": "2027-01-09",
             "end": "2027-01-12",
             "start_known": true,
