@@ -2033,15 +2033,9 @@
       }
     },
     "2026-12-25": {
-      "last_checked_at": "2026-12-25T13:42:25+09:00",
+      "last_checked_at": "2026-12-25T13:44:28+09:00",
       "status": "partial",
       "race_recovery": {
-        "06/07": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798173026,
-          "verified_at": 1798173026
-        },
         "08/07": {
           "reason": "missing_result",
           "state": "verified",
@@ -2065,20 +2059,26 @@
           "state": "verified",
           "attempted_at": 1798173745,
           "verified_at": 1798173745
+        },
+        "23/11": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798173868,
+          "verified_at": 1798173868
         }
       },
-      "last_success_at": "2026-12-25T13:42:26+09:00",
+      "last_success_at": "2026-12-25T13:44:30+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261225.json",
-        "http_last_modified": "Fri, 25 Dec 2026 04:33:34 GMT",
-        "etag": "\"6b2df21e-18bf97\""
+        "http_last_modified": "Fri, 25 Dec 2026 04:43:17 GMT",
+        "etag": "\"6b2df465-18c2a8\""
       },
-      "sha256": "3b3cc0249f4b352ec76edb3f9b7d767ff0b1948ed8b66da0ede6a90407a4f1b5",
+      "sha256": "a439783d0fb5db148abc84f83eb252d709182e8aabcf16afb7e88052628077d6",
       "summary": {
         "stadium_count": 15,
         "race_count": 180,
         "with_preview_count": 180,
-        "with_result_count": 85,
+        "with_result_count": 86,
         "grade_race_counts": {
           "G3": 12,
           "一般": 168
@@ -2086,7 +2086,7 @@
       }
     }
   },
-  "updated_at": "2026-12-25T13:42:26+09:00",
+  "updated_at": "2026-12-25T13:44:30+09:00",
   "today_date": "2026-12-25",
   "today_available": true
 }
