@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202612",
-    "fetched_at": "2026-12-26T03:44:35+09:00",
+    "fetched_at": "2026-12-27T02:41:18+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
     "events": [
         {
@@ -47,7 +47,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=01&hd=20261227",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-1-20261227",
             "time_slot": "night"
@@ -120,7 +120,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=02&hd=20261227",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-2-20261227",
             "time_slot": "day"
@@ -555,7 +555,7 @@
             "venue_name": "三国",
             "title": "マンスリーＢＯＡＴＲＡＣＥ杯",
             "start": "2026-12-24",
-            "end": "2026-12-28",
+            "end": "2026-12-29",
             "start_known": true,
             "end_known": true,
             "grade": "一般",
@@ -1213,7 +1213,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=20&hd=20261227",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202612",
             "components": [],
             "id": "meeting-20-20261227",
             "time_slot": "night"
