@@ -2128,7 +2128,7 @@
       }
     },
     "2026-12-26": {
-      "last_checked_at": "2026-12-26T13:46:26+09:00",
+      "last_checked_at": "2026-12-26T13:48:25+09:00",
       "status": "partial",
       "race_recovery": {
         "03/07": {
@@ -2136,6 +2136,12 @@
           "state": "verified",
           "attempted_at": 1798260386,
           "verified_at": 1798260386
+        },
+        "04/07": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798260505,
+          "verified_at": 1798260505
         },
         "10/01": {
           "reason": "missing_result",
@@ -2176,14 +2182,14 @@
         "10/07": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798258590,
-          "verified_at": 1798258590
+          "attempted_at": 1798260505,
+          "verified_at": 1798260505
         },
         "10/08": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798258590,
-          "verified_at": 1798258590
+          "attempted_at": 1798260505,
+          "verified_at": 1798260505
         },
         "10/09": {
           "reason": "missing_result",
@@ -2216,18 +2222,18 @@
           "verified_at": 1798260274
         }
       },
-      "last_success_at": "2026-12-26T13:46:27+09:00",
+      "last_success_at": "2026-12-26T13:48:26+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261226.json",
         "http_last_modified": "Sat, 26 Dec 2026 04:43:32 GMT",
         "etag": "\"6b2f45f4-1554ec\""
       },
-      "sha256": "042a1616bd807c31402d784555424e9230c6ae8ff9f6e829cfc3a1fa0f7934ef",
+      "sha256": "42858e42a0ba6559b4592c0119fa010118571e6a78394336a074ff06f528ce8b",
       "summary": {
         "stadium_count": 13,
         "race_count": 156,
         "with_preview_count": 156,
-        "with_result_count": 73,
+        "with_result_count": 74,
         "grade_race_counts": {
           "PG1": 12,
           "一般": 144
@@ -2235,7 +2241,7 @@
       }
     }
   },
-  "updated_at": "2026-12-26T13:46:27+09:00",
+  "updated_at": "2026-12-26T13:48:26+09:00",
   "today_date": "2026-12-26",
   "today_available": true
 }
