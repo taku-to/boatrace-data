@@ -2223,27 +2223,9 @@
       }
     },
     "2026-12-27": {
-      "last_checked_at": "2026-12-27T16:32:42+09:00",
+      "last_checked_at": "2026-12-27T16:34:29+09:00",
       "status": "partial",
       "race_recovery": {
-        "01/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798356385,
-          "verified_at": 1798356385
-        },
-        "07/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798356028,
-          "verified_at": 1798356028
-        },
-        "15/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798356147,
-          "verified_at": 1798356147
-        },
         "20/03": {
           "reason": "missing_result",
           "state": "verified",
@@ -2255,20 +2237,26 @@
           "state": "verified",
           "attempted_at": 1798356763,
           "verified_at": 1798356763
+        },
+        "24/03": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798356869,
+          "verified_at": 1798356869
         }
       },
-      "last_success_at": "2026-12-27T16:32:44+09:00",
+      "last_success_at": "2026-12-27T16:34:30+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261227.json",
-        "http_last_modified": "Sun, 27 Dec 2026 07:23:19 GMT",
-        "etag": "\"6b30bce7-1af12b\""
+        "http_last_modified": "Sun, 27 Dec 2026 07:33:28 GMT",
+        "etag": "\"6b30bf48-1af88b\""
       },
-      "sha256": "9e5213fed66befb2fbfff36b8a37918f18c7e89aa3ec3ed90bc3cbdd1ac13fa6",
+      "sha256": "af2ab431f8df1dfd1580f9176dafccad80ae779e6a0fe31401c8b47b241d37d8",
       "summary": {
         "stadium_count": 16,
         "race_count": 192,
         "with_preview_count": 192,
-        "with_result_count": 143,
+        "with_result_count": 144,
         "grade_race_counts": {
           "PG1": 12,
           "一般": 180
@@ -2276,7 +2264,7 @@
       }
     }
   },
-  "updated_at": "2026-12-27T16:32:44+09:00",
+  "updated_at": "2026-12-27T16:34:30+09:00",
   "today_date": "2026-12-27",
   "today_available": true
 }
