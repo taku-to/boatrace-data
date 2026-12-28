@@ -2245,7 +2245,7 @@
       }
     },
     "2026-12-28": {
-      "last_checked_at": "2026-12-28T11:42:31+09:00",
+      "last_checked_at": "2026-12-28T11:44:25+09:00",
       "status": "partial",
       "race_recovery": {
         "03/02": {
@@ -2254,43 +2254,31 @@
           "attempted_at": 1798425627,
           "verified_at": 1798425627
         },
-        "04/02": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798424907,
-          "verified_at": 1798424907
-        },
-        "05/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798425268,
-          "verified_at": 1798425268
-        },
-        "14/07": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798425147,
-          "verified_at": 1798425147
-        },
         "17/04": {
           "reason": "missing_result",
           "state": "verified",
           "attempted_at": 1798425751,
           "verified_at": 1798425751
+        },
+        "18/07": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798425865,
+          "verified_at": 1798425865
         }
       },
-      "last_success_at": "2026-12-28T11:42:32+09:00",
+      "last_success_at": "2026-12-28T11:44:27+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261228.json",
-        "http_last_modified": "Mon, 28 Dec 2026 02:33:29 GMT",
-        "etag": "\"6b31ca79-183ac7\""
+        "http_last_modified": "Mon, 28 Dec 2026 02:43:30 GMT",
+        "etag": "\"6b31ccd2-184276\""
       },
-      "sha256": "e5fd39d23d5d457d657485aa9d9486f605405be329c5ddb0148866289f2391d7",
+      "sha256": "6630af89faae2fe3ec13764f292801eb7e117b5f8e1a830ae71c8efba816e065",
       "summary": {
         "stadium_count": 15,
         "race_count": 180,
         "with_preview_count": 180,
-        "with_result_count": 36,
+        "with_result_count": 37,
         "grade_race_counts": {
           "PG1": 12,
           "一般": 168
@@ -2298,7 +2286,7 @@
       }
     }
   },
-  "updated_at": "2026-12-28T11:42:32+09:00",
+  "updated_at": "2026-12-28T11:44:27+09:00",
   "today_date": "2026-12-28",
   "today_available": true
 }
