@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202702",
-    "fetched_at": "2026-12-28T03:06:22+09:00",
+    "fetched_at": "2026-12-29T07:29:43+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
     "events": [
         {
@@ -1163,7 +1163,7 @@
             "venue": 24,
             "venue_name": "大村",
             "title": "スポーツニッポン杯",
-            "start": "2027-02-21",
+            "start": "2027-02-20",
             "end": "2027-02-25",
             "start_known": true,
             "end_known": true,
@@ -1172,7 +1172,7 @@
             "source_class": "is-gradeColorIppan",
             "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202702",
             "components": [],
-            "id": "meeting-24-20270221",
+            "id": "meeting-24-20270220",
             "time_slot": "night"
         },
         {
