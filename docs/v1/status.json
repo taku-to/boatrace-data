@@ -2267,7 +2267,7 @@
       }
     },
     "2026-12-29": {
-      "last_checked_at": "2026-12-29T11:22:27+09:00",
+      "last_checked_at": "2026-12-29T11:24:34+09:00",
       "status": "partial",
       "race_recovery": {
         "02/02": {
@@ -2276,62 +2276,26 @@
           "attempted_at": 1798510947,
           "verified_at": 1798510947
         },
-        "03/01": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798510229,
-          "verified_at": 1798510229
-        },
-        "05/02": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798510106,
-          "verified_at": 1798510106
-        },
-        "06/02": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798510588,
-          "verified_at": 1798510588
-        },
-        "09/02": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798510229,
-          "verified_at": 1798510229
-        },
         "10/06": {
           "reason": "missing_result",
           "state": "verified",
           "attempted_at": 1798510827,
           "verified_at": 1798510827
         },
-        "14/06": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798509869,
-          "verified_at": 1798509869
-        },
         "16/02": {
           "reason": "missing_result",
           "state": "verified",
           "attempted_at": 1798510947,
           "verified_at": 1798510947
-        },
-        "21/06": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798510707,
-          "verified_at": 1798510707
         }
       },
-      "last_success_at": "2026-12-29T11:22:29+09:00",
+      "last_success_at": "2026-12-29T11:24:35+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261229.json",
-        "http_last_modified": "Tue, 29 Dec 2026 02:17:59 GMT",
-        "etag": "\"6b331857-1d00f6\""
+        "http_last_modified": "Tue, 29 Dec 2026 02:24:10 GMT",
+        "etag": "\"6b3319ca-1d1070\""
       },
-      "sha256": "a868e78a57da0e173ea50a94d8a31182c651df08aa65fba274d5a11f5c43d71e",
+      "sha256": "6b4159cf71842ef77af06c873f422f40695ca4eeb105abca7ed4ac62f941ebfb",
       "summary": {
         "stadium_count": 18,
         "race_count": 216,
@@ -2344,7 +2308,7 @@
       }
     }
   },
-  "updated_at": "2026-12-29T11:22:29+09:00",
+  "updated_at": "2026-12-29T11:24:35+09:00",
   "today_date": "2026-12-29",
   "today_available": true
 }
