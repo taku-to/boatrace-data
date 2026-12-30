@@ -2289,46 +2289,28 @@
       }
     },
     "2026-12-30": {
-      "last_checked_at": "2026-12-30T16:42:28+09:00",
+      "last_checked_at": "2026-12-30T16:44:27+09:00",
       "status": "partial",
       "race_recovery": {
-        "01/03": {
+        "12/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798615711,
-          "verified_at": 1798615711
-        },
-        "16/12": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798616186,
-          "verified_at": 1798616186
-        },
-        "20/03": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798615946,
-          "verified_at": 1798615946
-        },
-        "22/12": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798616434,
-          "verified_at": 1798616434
+          "attempted_at": 1798616667,
+          "verified_at": 1798616667
         }
       },
-      "last_success_at": "2026-12-30T16:42:28+09:00",
+      "last_success_at": "2026-12-30T16:44:29+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261230.json",
-        "http_last_modified": "Wed, 30 Dec 2026 07:33:28 GMT",
-        "etag": "\"6b34b3c8-1b0cea\""
+        "http_last_modified": "Wed, 30 Dec 2026 07:43:18 GMT",
+        "etag": "\"6b34b616-1b179c\""
       },
-      "sha256": "d6c3c529b0d5114d41438390ad3fa15c7dff3c48659a1f92264418c3bdcff906",
+      "sha256": "3ac2996b2f08219def56ca3b3e14abb3e6987bc27e90daee1f6df10e2142275e",
       "summary": {
         "stadium_count": 16,
         "race_count": 192,
         "with_preview_count": 192,
-        "with_result_count": 153,
+        "with_result_count": 154,
         "grade_race_counts": {
           "PG1": 12,
           "一般": 180
@@ -2336,7 +2318,7 @@
       }
     }
   },
-  "updated_at": "2026-12-30T16:42:28+09:00",
+  "updated_at": "2026-12-30T16:44:29+09:00",
   "today_date": "2026-12-30",
   "today_available": true
 }
