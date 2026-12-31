@@ -2311,29 +2311,16 @@
       }
     },
     "2026-12-31": {
-      "last_checked_at": "2026-12-31T20:52:38+09:00",
-      "status": "partial",
-      "race_recovery": {
-        "01/12": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798717958,
-          "verified_at": 1798717958
-        },
-        "15/12": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798717583,
-          "verified_at": 1798717583
-        }
-      },
-      "last_success_at": "2026-12-31T20:52:39+09:00",
+      "last_checked_at": "2026-12-31T20:54:30+09:00",
+      "status": "ok",
+      "race_recovery": {},
+      "last_success_at": "2026-12-31T20:54:30+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2026/20261231.json",
-        "http_last_modified": "Thu, 31 Dec 2026 11:42:49 GMT",
-        "etag": "\"6b363fb9-1ed185\""
+        "http_last_modified": "Thu, 31 Dec 2026 11:52:54 GMT",
+        "etag": "\"6b364216-1ed669\""
       },
-      "sha256": "303cc39481eb46f20ff143b0f749bf17609a183d4391004d6b9cb3b3a95055a1",
+      "sha256": "d5eb6cb2a6cf89b1c1500daa761161086574178c134cf87aa0e3f300b1e05935",
       "summary": {
         "stadium_count": 18,
         "race_count": 216,
@@ -2346,7 +2333,7 @@
       }
     }
   },
-  "updated_at": "2026-12-31T20:52:39+09:00",
+  "updated_at": "2026-12-31T20:54:30+09:00",
   "today_date": "2026-12-31",
   "today_available": true
 }
