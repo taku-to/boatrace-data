@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202701",
-    "fetched_at": "2026-12-31T04:32:45+09:00",
+    "fetched_at": "2027-01-01T04:51:49+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
     "events": [
         {
@@ -369,7 +369,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=07&hd=20270101",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-7-20270101",
             "time_slot": "night"
@@ -509,7 +509,7 @@
             "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-9-20261229",
-            "time_slot": "day"
+            "time_slot": "unknown"
         },
         {
             "venue": 9,
@@ -570,7 +570,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=10&hd=20270101",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-10-20270101",
             "time_slot": "morning"
@@ -1537,6 +1537,8 @@
         "2027-01-24",
         "2027-01-31"
     ],
-    "warnings": [],
+    "warnings": [
+        "時間帯は前回維持 0件・未確認 1件です。"
+    ],
     "time_slot_source": "https:\/\/www.motorboatracing-association.jp\/cgi-bin\/kaisai.cgi?MONTH=1&YEAR=2027"
 }
