@@ -2333,7 +2333,7 @@
       }
     },
     "2027-01-01": {
-      "last_checked_at": "2027-01-01T20:46:40+09:00",
+      "last_checked_at": "2027-01-01T20:48:33+09:00",
       "status": "partial",
       "race_recovery": {
         "09/01": {
@@ -2351,14 +2351,14 @@
         "09/03": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "09/04": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "09/05": {
           "reason": "missing_result",
@@ -2393,14 +2393,14 @@
         "09/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "09/11": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "09/12": {
           "reason": "missing_result",
@@ -2477,8 +2477,8 @@
         "14/12": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "15/01": {
           "reason": "missing_result",
@@ -2507,26 +2507,26 @@
         "15/05": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "15/06": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "15/07": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "15/08": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798802306,
-          "verified_at": 1798802306
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         },
         "15/09": {
           "reason": "missing_result",
@@ -2551,27 +2551,33 @@
           "state": "verified",
           "attempted_at": 1798803866,
           "verified_at": 1798803866
+        },
+        "19/12": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798804113,
+          "verified_at": 1798804113
         }
       },
-      "last_success_at": "2027-01-01T20:46:40+09:00",
+      "last_success_at": "2027-01-01T20:48:35+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270101.json",
-        "http_last_modified": "Fri, 01 Jan 2027 11:42:27 GMT",
-        "etag": "\"6b379123-1950a0\""
+        "http_last_modified": "Fri, 01 Jan 2027 11:42:37 GMT",
+        "etag": "\"6b37912d-1950a0\""
       },
-      "sha256": "23cf458d5f083de56b86d183108775b6c9a84967d2bcd7bcc2cece93ef1e5ddf",
+      "sha256": "c716d56bc813c290ad9c317218c8a31b3c0cff8f6fa71ddd3a672b3fa2f9becb",
       "summary": {
         "stadium_count": 15,
         "race_count": 180,
         "with_preview_count": 180,
-        "with_result_count": 173,
+        "with_result_count": 174,
         "grade_race_counts": {
           "一般": 180
         }
       }
     }
   },
-  "updated_at": "2027-01-01T20:46:40+09:00",
+  "updated_at": "2027-01-01T20:48:35+09:00",
   "today_date": "2027-01-01",
   "today_available": true
 }
