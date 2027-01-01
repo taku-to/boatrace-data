@@ -2333,15 +2333,9 @@
       }
     },
     "2027-01-01": {
-      "last_checked_at": "2027-01-01T18:12:28+09:00",
+      "last_checked_at": "2027-01-01T18:14:25+09:00",
       "status": "partial",
       "race_recovery": {
-        "07/07": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798794144,
-          "verified_at": 1798794144
-        },
         "09/01": {
           "reason": "missing_result",
           "state": "verified",
@@ -2357,14 +2351,14 @@
         "09/03": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "09/04": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "09/05": {
           "reason": "missing_result",
@@ -2399,14 +2393,14 @@
         "09/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "09/11": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "09/12": {
           "reason": "missing_result",
@@ -2483,8 +2477,8 @@
         "14/12": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "15/01": {
           "reason": "missing_result",
@@ -2513,20 +2507,26 @@
         "15/05": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "15/06": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "15/07": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798793064,
-          "verified_at": 1798793064
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
+        },
+        "15/08": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798794865,
+          "verified_at": 1798794865
         },
         "19/07": {
           "reason": "missing_result",
@@ -2535,25 +2535,25 @@
           "verified_at": 1798794748
         }
       },
-      "last_success_at": "2027-01-01T18:12:30+09:00",
+      "last_success_at": "2027-01-01T18:14:26+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270101.json",
-        "http_last_modified": "Fri, 01 Jan 2027 09:02:42 GMT",
-        "etag": "\"6b376bb2-191a0a\""
+        "http_last_modified": "Fri, 01 Jan 2027 09:12:43 GMT",
+        "etag": "\"6b376e0b-191c81\""
       },
-      "sha256": "0cfc974c6a46e97c83fc79a4109347254a17b3d786e2c167742916e3df9830b3",
+      "sha256": "a6b49b21fd8f165f70a5011f8bb6bd09cf45ee0229b0e0dd7270af20c4cccdcb",
       "summary": {
         "stadium_count": 15,
         "race_count": 180,
         "with_preview_count": 180,
-        "with_result_count": 148,
+        "with_result_count": 149,
         "grade_race_counts": {
           "一般": 180
         }
       }
     }
   },
-  "updated_at": "2027-01-01T18:12:30+09:00",
+  "updated_at": "2027-01-01T18:14:26+09:00",
   "today_date": "2027-01-01",
   "today_available": true
 }
