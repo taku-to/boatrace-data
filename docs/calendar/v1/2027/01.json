@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "month": "202701",
-    "fetched_at": "2027-01-01T04:51:49+09:00",
+    "fetched_at": "2027-01-02T04:53:13+09:00",
     "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
     "events": [
         {
@@ -15,7 +15,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=01&hd=20270102",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-1-20270102",
             "time_slot": "night"
@@ -111,7 +111,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=03&hd=20270102",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-3-20270102",
             "time_slot": "day"
@@ -500,7 +500,7 @@
             "venue_name": "津",
             "title": "伊勢新聞社新春レース",
             "start": "2026-12-29",
-            "end": "2027-01-03",
+            "end": "2027-01-04",
             "start_known": true,
             "end_known": true,
             "grade": "一般",
@@ -509,7 +509,7 @@
             "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-9-20261229",
-            "time_slot": "unknown"
+            "time_slot": "day"
         },
         {
             "venue": 9,
@@ -564,7 +564,7 @@
             "venue_name": "三国",
             "title": "第５２回初夢賞",
             "start": "2027-01-01",
-            "end": "2027-01-06",
+            "end": "2027-01-07",
             "start_known": true,
             "end_known": true,
             "grade": "一般",
@@ -691,7 +691,7 @@
             "grade": "一般",
             "series": null,
             "source_class": "is-gradeColorIppan",
-            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/assen?jcd=12&hd=20270102",
+            "source_url": "https:\/\/www.boatrace.jp\/owpc\/pc\/race\/monthlyschedule?ym=202701",
             "components": [],
             "id": "meeting-12-20270102",
             "time_slot": "day"
@@ -870,7 +870,7 @@
             "venue_name": "丸亀",
             "title": "市長杯争奪 ＢＯＡＴＲＡＣＥまるがめ大賞",
             "start": "2026-12-30",
-            "end": "2027-01-04",
+            "end": "2027-01-05",
             "start_known": true,
             "end_known": true,
             "grade": "一般",
@@ -1537,8 +1537,6 @@
         "2027-01-24",
         "2027-01-31"
     ],
-    "warnings": [
-        "時間帯は前回維持 0件・未確認 1件です。"
-    ],
+    "warnings": [],
     "time_slot_source": "https:\/\/www.motorboatracing-association.jp\/cgi-bin\/kaisai.cgi?MONTH=1&YEAR=2027"
 }
