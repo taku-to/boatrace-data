@@ -2333,7 +2333,7 @@
       }
     },
     "2027-01-01": {
-      "last_checked_at": "2027-01-01T22:32:23+09:00",
+      "last_checked_at": "2027-01-01T22:34:24+09:00",
       "status": "partial",
       "race_recovery": {
         "09/01": {
@@ -2551,21 +2551,15 @@
           "state": "verified",
           "attempted_at": 1798809505,
           "verified_at": 1798809505
-        },
-        "24/11": {
-          "reason": "missing_result",
-          "state": "verified",
-          "attempted_at": 1798809984,
-          "verified_at": 1798809984
         }
       },
-      "last_success_at": "2027-01-01T22:32:23+09:00",
+      "last_success_at": "2027-01-01T22:34:24+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270101.json",
-        "http_last_modified": "Fri, 01 Jan 2027 13:12:24 GMT",
-        "etag": "\"6b37a638-195ce8\""
+        "http_last_modified": "Fri, 01 Jan 2027 13:32:17 GMT",
+        "etag": "\"6b37aae1-195f45\""
       },
-      "sha256": "f9be11dc73c4017378dac428d6a62c6295b94068775f4038ef2b23e95ca38aa7",
+      "sha256": "28ad26d0d2a39ed1cfaf9a5b73007e4e13389bde2b96916a1371ead493fa5d6d",
       "summary": {
         "stadium_count": 15,
         "race_count": 180,
@@ -2577,7 +2571,7 @@
       }
     }
   },
-  "updated_at": "2027-01-01T22:32:23+09:00",
+  "updated_at": "2027-01-01T22:34:24+09:00",
   "today_date": "2027-01-01",
   "today_available": true
 }
