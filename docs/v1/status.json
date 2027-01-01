@@ -2333,7 +2333,7 @@
       }
     },
     "2027-01-01": {
-      "last_checked_at": "2027-01-01T19:30:25+09:00",
+      "last_checked_at": "2027-01-01T19:32:42+09:00",
       "status": "partial",
       "race_recovery": {
         "09/01": {
@@ -2405,20 +2405,20 @@
         "09/12": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "10/04": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "10/05": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "10/06": {
           "reason": "missing_result",
@@ -2435,8 +2435,8 @@
         "10/08": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "10/09": {
           "reason": "missing_result",
@@ -2489,20 +2489,20 @@
         "15/02": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "15/03": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "15/04": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798797744,
-          "verified_at": 1798797744
+          "attempted_at": 1798799562,
+          "verified_at": 1798799562
         },
         "15/05": {
           "reason": "missing_result",
@@ -2553,7 +2553,7 @@
           "verified_at": 1798799303
         }
       },
-      "last_success_at": "2027-01-01T19:30:26+09:00",
+      "last_success_at": "2027-01-01T19:32:42+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270101.json",
         "http_last_modified": "Fri, 01 Jan 2027 10:22:48 GMT",
@@ -2571,7 +2571,7 @@
       }
     }
   },
-  "updated_at": "2027-01-01T19:30:26+09:00",
+  "updated_at": "2027-01-01T19:32:42+09:00",
   "today_date": "2027-01-01",
   "today_available": true
 }
