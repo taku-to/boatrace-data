@@ -2333,7 +2333,7 @@
       }
     },
     "2027-01-01": {
-      "last_checked_at": "2027-01-01T11:12:24+09:00",
+      "last_checked_at": "2027-01-01T11:14:24+09:00",
       "status": "partial",
       "race_recovery": {
         "06/02": {
@@ -2357,19 +2357,25 @@
         "10/04": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798767863,
-          "verified_at": 1798767863
+          "attempted_at": 1798769665,
+          "verified_at": 1798769665
+        },
+        "10/05": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798769665,
+          "verified_at": 1798769665
         },
         "14/05": {
           "reason": "missing_result",
           "state": "awaiting_official",
-          "attempted_at": 1798769544
+          "attempted_at": 1798769665
         },
-        "16/01": {
+        "17/03": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798768944,
-          "verified_at": 1798768944
+          "attempted_at": 1798769665,
+          "verified_at": 1798769665
         },
         "18/06": {
           "reason": "missing_result",
@@ -2384,25 +2390,25 @@
           "verified_at": 1798769544
         }
       },
-      "last_success_at": "2027-01-01T11:12:26+09:00",
+      "last_success_at": "2027-01-01T11:14:27+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270101.json",
-        "http_last_modified": "Fri, 01 Jan 2027 02:03:17 GMT",
-        "etag": "\"6b370965-183b0d\""
+        "http_last_modified": "Fri, 01 Jan 2027 02:13:24 GMT",
+        "etag": "\"6b370bc4-183d7c\""
       },
-      "sha256": "90f4ade45c9776ddfead1a8bb179dd466c4d8d9f5c70220504cc76202ac47ff7",
+      "sha256": "3efb942bbcd1be9eddb3e8743318fae16b43bf0d8fa5e7c88e691b35278ab903",
       "summary": {
         "stadium_count": 15,
         "race_count": 180,
         "with_preview_count": 180,
-        "with_result_count": 34,
+        "with_result_count": 36,
         "grade_race_counts": {
           "一般": 180
         }
       }
     }
   },
-  "updated_at": "2027-01-01T11:12:26+09:00",
+  "updated_at": "2027-01-01T11:14:27+09:00",
   "today_date": "2027-01-01",
   "today_available": true
 }
