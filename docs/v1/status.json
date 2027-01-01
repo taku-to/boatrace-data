@@ -2333,20 +2333,20 @@
       }
     },
     "2027-01-01": {
-      "last_checked_at": "2027-01-01T17:46:24+09:00",
+      "last_checked_at": "2027-01-01T17:48:25+09:00",
       "status": "partial",
       "race_recovery": {
         "09/01": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798791503,
-          "verified_at": 1798791503
+          "attempted_at": 1798793305,
+          "verified_at": 1798793305
         },
         "09/02": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798791503,
-          "verified_at": 1798791503
+          "attempted_at": 1798793305,
+          "verified_at": 1798793305
         },
         "09/03": {
           "reason": "missing_result",
@@ -2441,14 +2441,14 @@
         "10/09": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798791503,
-          "verified_at": 1798791503
+          "attempted_at": 1798793305,
+          "verified_at": 1798793305
         },
         "10/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798791503,
-          "verified_at": 1798791503
+          "attempted_at": 1798793305,
+          "verified_at": 1798793305
         },
         "10/11": {
           "reason": "missing_result",
@@ -2529,11 +2529,11 @@
           "verified_at": 1798793064
         }
       },
-      "last_success_at": "2027-01-01T17:46:25+09:00",
+      "last_success_at": "2027-01-01T17:48:25+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270101.json",
-        "http_last_modified": "Fri, 01 Jan 2027 08:42:38 GMT",
-        "etag": "\"6b3766fe-191259\""
+        "http_last_modified": "Fri, 01 Jan 2027 08:42:36 GMT",
+        "etag": "\"6b3766fc-191259\""
       },
       "sha256": "a3618194bf2b7c2df0a635e95be8939169016dd0a8756378659cbaac8d14fb96",
       "summary": {
@@ -2547,7 +2547,7 @@
       }
     }
   },
-  "updated_at": "2027-01-01T17:46:25+09:00",
+  "updated_at": "2027-01-01T17:48:25+09:00",
   "today_date": "2027-01-01",
   "today_available": true
 }
