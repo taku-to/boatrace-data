@@ -2571,7 +2571,7 @@
       }
     },
     "2027-01-02": {
-      "last_checked_at": "2027-01-02T14:38:24+09:00",
+      "last_checked_at": "2027-01-02T14:40:24+09:00",
       "status": "partial",
       "race_recovery": {
         "03/09": {
@@ -2607,8 +2607,8 @@
         "08/05": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798866528,
-          "verified_at": 1798866528
+          "attempted_at": 1798868424,
+          "verified_at": 1798868424
         },
         "08/06": {
           "reason": "missing_result",
@@ -2619,8 +2619,8 @@
         "08/07": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798866528,
-          "verified_at": 1798866528
+          "attempted_at": 1798868424,
+          "verified_at": 1798868424
         },
         "08/08": {
           "reason": "missing_result",
@@ -2693,27 +2693,33 @@
           "state": "verified",
           "attempted_at": 1798868304,
           "verified_at": 1798868304
+        },
+        "23/12": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798868424,
+          "verified_at": 1798868424
         }
       },
-      "last_success_at": "2027-01-02T14:38:25+09:00",
+      "last_success_at": "2027-01-02T14:40:25+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270102.json",
         "http_last_modified": "Sat, 02 Jan 2027 05:33:21 GMT",
         "etag": "\"6b388c21-1c2955\""
       },
-      "sha256": "f28ea1514fd7b4119697de3501af04ac7a278dcdac5de46bf468a88011ad36b9",
+      "sha256": "b77d8fe574ec1d02e7699dff3a650774b51fd04955e17463dd97f460d444c30b",
       "summary": {
         "stadium_count": 17,
         "race_count": 204,
         "with_preview_count": 204,
-        "with_result_count": 121,
+        "with_result_count": 122,
         "grade_race_counts": {
           "一般": 204
         }
       }
     }
   },
-  "updated_at": "2027-01-02T14:38:25+09:00",
+  "updated_at": "2027-01-02T14:40:25+09:00",
   "today_date": "2027-01-02",
   "today_available": true
 }
