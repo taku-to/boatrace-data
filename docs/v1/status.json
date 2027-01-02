@@ -2571,7 +2571,7 @@
       }
     },
     "2027-01-02": {
-      "last_checked_at": "2027-01-02T16:04:25+09:00",
+      "last_checked_at": "2027-01-02T16:06:48+09:00",
       "status": "partial",
       "race_recovery": {
         "01/02": {
@@ -2589,14 +2589,14 @@
         "08/01": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "08/02": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "08/03": {
           "reason": "missing_result",
@@ -2631,20 +2631,20 @@
         "08/08": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "08/09": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "08/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "08/11": {
           "reason": "missing_result",
@@ -2685,8 +2685,8 @@
         "09/07": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "09/08": {
           "reason": "missing_result",
@@ -2697,14 +2697,14 @@
         "09/09": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "09/10": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798871667,
-          "verified_at": 1798871667
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         },
         "09/11": {
           "reason": "missing_result",
@@ -2717,27 +2717,33 @@
           "state": "verified",
           "attempted_at": 1798872882,
           "verified_at": 1798872882
+        },
+        "16/11": {
+          "reason": "missing_result",
+          "state": "verified",
+          "attempted_at": 1798873608,
+          "verified_at": 1798873608
         }
       },
-      "last_success_at": "2027-01-02T16:04:25+09:00",
+      "last_success_at": "2027-01-02T16:06:50+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270102.json",
-        "http_last_modified": "Sat, 02 Jan 2027 07:03:01 GMT",
-        "etag": "\"6b38a125-1c5f8c\""
+        "http_last_modified": "Sat, 02 Jan 2027 07:03:09 GMT",
+        "etag": "\"6b38a12d-1c5f8c\""
       },
-      "sha256": "6e0be6025bdf818bfb2a6c261e400aea7ba090f7d83060ea6d32fbac25f62db0",
+      "sha256": "95093e631f8f0ddafe4844a33bc021d900270615279509c268df1caba2111e56",
       "summary": {
         "stadium_count": 17,
         "race_count": 204,
         "with_preview_count": 204,
-        "with_result_count": 146,
+        "with_result_count": 147,
         "grade_race_counts": {
           "一般": 204
         }
       }
     }
   },
-  "updated_at": "2027-01-02T16:04:25+09:00",
+  "updated_at": "2027-01-02T16:06:50+09:00",
   "today_date": "2027-01-02",
   "today_available": true
 }
