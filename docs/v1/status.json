@@ -2571,7 +2571,7 @@
       }
     },
     "2027-01-02": {
-      "last_checked_at": "2027-01-02T18:14:24+09:00",
+      "last_checked_at": "2027-01-02T18:16:24+09:00",
       "status": "partial",
       "race_recovery": {
         "08/01": {
@@ -2601,8 +2601,8 @@
         "08/05": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798879482,
-          "verified_at": 1798879482
+          "attempted_at": 1798881384,
+          "verified_at": 1798881384
         },
         "08/06": {
           "reason": "missing_result",
@@ -2613,8 +2613,8 @@
         "08/07": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798879482,
-          "verified_at": 1798879482
+          "attempted_at": 1798881384,
+          "verified_at": 1798881384
         },
         "08/08": {
           "reason": "missing_result",
@@ -2637,14 +2637,14 @@
         "08/11": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798879584,
-          "verified_at": 1798879584
+          "attempted_at": 1798881384,
+          "verified_at": 1798881384
         },
         "08/12": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798879584,
-          "verified_at": 1798879584
+          "attempted_at": 1798881384,
+          "verified_at": 1798881384
         },
         "09/03": {
           "reason": "missing_result",
@@ -2697,8 +2697,8 @@
         "09/11": {
           "reason": "missing_result",
           "state": "verified",
-          "attempted_at": 1798879584,
-          "verified_at": 1798879584
+          "attempted_at": 1798881384,
+          "verified_at": 1798881384
         },
         "09/12": {
           "reason": "missing_result",
@@ -2719,7 +2719,7 @@
           "verified_at": 1798880905
         }
       },
-      "last_success_at": "2027-01-02T18:14:26+09:00",
+      "last_success_at": "2027-01-02T18:16:25+09:00",
       "source": {
         "url": "https://boatraceopenapi.github.io/api/v1/2027/20270102.json",
         "http_last_modified": "Sat, 02 Jan 2027 09:12:52 GMT",
@@ -2737,7 +2737,7 @@
       }
     }
   },
-  "updated_at": "2027-01-02T18:14:26+09:00",
+  "updated_at": "2027-01-02T18:16:25+09:00",
   "today_date": "2027-01-02",
   "today_available": true
 }
